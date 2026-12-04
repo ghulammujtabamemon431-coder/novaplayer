@@ -1,10 +1,9 @@
 {
   "expo": {
-    "name": "nova-player",
-    "slug": "nova-player",
+    "name": "novaplayer",
+    "slug": "novaplayer",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
     "scheme": "novaplayer",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
@@ -12,30 +11,22 @@
       "supportsTablet": true
     },
     "android": {
-      "adaptiveIcon": {
-        "foregroundImage": "./assets/images/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
-      },
-      "edgeToEdgeEnabled": true,
-      "package": "com.nova.player"
+      "package": "com.ghulam.novaplayer"
     },
-    "web": {
-      "bundler": "metro",
-      "output": "static",
-      "favicon": "./assets/images/favicon.png"
-    },
+    "web": {},
     "plugins": [
       "expo-router",
-      "expo-video"
+      "expo-secure-store"
     ],
     "experiments": {
       "typedRoutes": true
     },
-    "owner": "123ghulammujtaba",
     "extra": {
+      "router": {},
       "eas": {
-        "projectId": "3124aa6a-cd4d-4883-a966-cb85bd42751c"
+        "projectId": "b2e8e2b1-2f5c-4e3b-9c9a-81e7ba2b2ee3"
       }
-    }
+    },
+    "owner": "ghulammujtabamemon431"
   }
 }
