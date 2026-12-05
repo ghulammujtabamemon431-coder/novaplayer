@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "novaplayer",
-    "slug": "novaplayer",
+    "name": "nova-player",
+    "slug": "nova-player",
     "version": "1.0.0",
     "orientation": "portrait",
     "scheme": "novaplayer",
@@ -14,13 +14,6 @@
       "package": "com.ghulam.novaplayer"
     },
     "web": {},
-    "plugins": [
-      "expo-router",
-      "expo-secure-store"
-    ],
-    "experiments": {
-      "typedRoutes": true
-    },
     "extra": {
       "router": {},
       "eas": {
