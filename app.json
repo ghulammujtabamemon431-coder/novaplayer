@@ -13,13 +13,6 @@
     "android": {
       "package": "com.ghulam.novaplayer"
     },
-    "web": {},
-    "extra": {
-      "router": {},
-      "eas": {
-        "projectId": "b2e8e2b1-2f5c-4e3b-9c9a-81e7ba2b2ee3"
-      }
-    },
-    "owner": "ghulammujtabamemon431"
+    "web": {}
   }
 }
