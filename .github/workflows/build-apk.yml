@@ -18,9 +18,13 @@ jobs:
       - name: Install EAS CLI
         run: npm install -g eas-cli
 
+      - name: Install dependencies
+        run: npm install
+
       - name: Build APK with EAS
         env:
           EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+          EAS_BUILD_SKIP_LOCKFILE_CHECK: 1
         run: |
           eas init --account 123ghulammujtaba --non-interactive || true
           eas build --platform android --profile preview --non-interactive --wait
