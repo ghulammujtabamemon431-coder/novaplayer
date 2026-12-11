@@ -1,18 +1,16 @@
 {
   "expo": {
-    "name": "nova-player",
-    "slug": "nova-player",
+    "name": "NovaPlayer",
+    "slug": "NovaPlayer",
     "version": "1.0.0",
     "orientation": "portrait",
     "scheme": "novaplayer",
-    "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
-    "ios": {
-      "supportsTablet": true
-    },
-    "android": {
-      "package": "com.ghulam.novaplayer"
-    },
-    "web": {}
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": { "image": "./assets/splash.png", "resizeMode": "contain", "backgroundColor": "#1a0033" },
+    "android": { "package": "com.ghulam.novaplayer", "versionCode": 1 },
+    "plugins": [
+      ["expo-media-library", { "photosPermission": "NovaPlayer ko gallery ki video aur audio dikhane ki ijazat dein", "isAccessMediaLocationEnabled": true }]
+    ]
   }
 }
